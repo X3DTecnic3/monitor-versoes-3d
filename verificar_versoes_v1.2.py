@@ -32,6 +32,13 @@ FONTES = [
         "usar_browser": False,
     },
     {
+        "id": "einscan-medixa",
+        "nome": "EinScan Medixa",
+        "fabricante": "Shining 3D",
+        "url": "https://support.einscan.com/en/support/solutions/articles/60001649437-the-latest-software-for-einscan-medixa",
+        "usar_browser": False,
+    },
+    {
         "id": "exmodel",
         "nome": "EXModel",
         "fabricante": "Shining 3D",
