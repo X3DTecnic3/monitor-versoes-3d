@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-10T07:31:43.692285+00:00",
+  "atualizado_em": "2026-12-10T13:23:49.636752+00:00",
   "softwares": [
     {
       "id": "exscan-trak",
@@ -18,7 +18,7 @@
       "hash_conteudo": "9e9625f5f9371244827292363bccc0a4cfd8c716bc75e5e5fea1a3a6eec4099f",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-12-02T08:00:38.927454+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -41,7 +41,7 @@
       "hash_conteudo": "07efb559f62b27d6bb34972fe704560d42c7507221b4db43662f78d2bcc60252",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T11:06:04.754129+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -59,7 +59,7 @@
       "hash_conteudo": "344ba10f9471156493a8e58d37b0b58b96c765be701db23bcb3226bb2a56d0d4",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-12-02T15:47:55.817476+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -77,7 +77,7 @@
       "hash_conteudo": "fe5b620eecae357cafd896b76e57b8e0bc8328b14af7f3461364d6a15ec5665e",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T12:52:38.568207+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -97,7 +97,7 @@
       "hash_conteudo": "d1e70bd32f023497545a80c32baf7f58f19d57c4415df309c4ffab611a7aa499",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T12:52:38.568207+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -118,7 +118,7 @@
       "hash_conteudo": "9d89b07226d70eb6506e65ed35e26e8ea08ae30da5057a8d8eaddbb05ea0cd10",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T12:52:38.568207+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -138,7 +138,7 @@
       "hash_conteudo": "720c63991cf6c8e116968178ced2b6b5e0fa9fb721f07444dc008cf8119b42fa",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T12:52:38.568207+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -158,7 +158,7 @@
       "hash_conteudo": "5d9bf51487efce1e7ade79e1f2b173aef43999405d93d00f2cab48723b2f4733",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T13:14:25.852263+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -179,7 +179,7 @@
       "hash_conteudo": "74d17b2fe11330d65d0fd5faf299dfd20468bb51c139e361a88c78b237892df3",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T12:52:38.568207+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -197,7 +197,7 @@
       "hash_conteudo": "88f3f6d91ab7a010437dfc31b2af3d7302fb2315f3c35523398d0d57cb371938",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T12:52:38.568207+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -218,7 +218,7 @@
       "hash_conteudo": "9c2a9ab3688b28313547eb0edbe979b3aa67bc4fa00b6a86c141a4639a7c347b",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T12:52:38.568207+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -237,7 +237,7 @@
       "hash_conteudo": "05ea178b418c8e959a95b9d417148938a5623c2c359bc6dd28f2b0c03d72f9f1",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T12:52:38.568207+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -256,7 +256,7 @@
       "hash_conteudo": "ae4a8f8ab38496863c3816bb0baa1beff1e773005fe3d02d69e47d44b22875a3",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T12:52:38.568207+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -279,7 +279,7 @@
       "hash_conteudo": "1088706bd681ebcdd8d7c694ca39b7eab4c5a37830448de750bfe74fa1f95fe9",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T12:52:38.568207+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -298,7 +298,7 @@
       "hash_conteudo": "b96c77778da5e647628a1dee582b525d11461c083c639707a969b2d3f8faae71",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-23T11:02:56.846004+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -317,7 +317,7 @@
       "hash_conteudo": "7991218708529314f3e8e5d3f799609c76685410cc212b99c3613e4119971d56",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-23T11:20:52.049661+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -340,7 +340,7 @@
       "hash_conteudo": "a33740665ccf04ff18b7c5057606b49c57ab6e4371b7052c2e034da9120c341b",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-26T12:57:09.598221+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -360,7 +360,7 @@
       "hash_conteudo": "e57744984b4bb21990cfefa7091a8d833aac2a547a6320988cf9dc466fe20814",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-23T11:02:56.846004+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -381,7 +381,7 @@
       "hash_conteudo": "41e01a870a0911db75f6623919adaa842c04934173b189bdb185bc8ccd695007",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-25T16:57:51.593528+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -399,7 +399,7 @@
       "hash_conteudo": "ee6d4978284f0db8fac7adf9974e1f6fe8998e464c863e68b4d0babf3cceefde",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-25T16:48:10.914963+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -417,7 +417,7 @@
       "hash_conteudo": "6972e92c1e4995b305e7630ea2b8cf06ba85faf801a44392e430e64ef4915326",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-25T17:47:32.617493+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -432,10 +432,10 @@
       "historico_versoes": [
         "2026.4"
       ],
-      "hash_conteudo": "3fd68efc9ef1942b18098ab1ac6deb8049ae79e6c0452ef04eb4d3e37601d600",
+      "hash_conteudo": "11813253dd260695e46447701f920fefd2ef8847461203f61d731384d06c23a2",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-25T16:48:10.914963+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -451,10 +451,10 @@
       "historico_versoes": [
         "2026.1.1"
       ],
-      "hash_conteudo": "052c5fa64e6dc5455cfb7aa35ca17bb8dbb6572133525800b0089161d55b154d",
+      "hash_conteudo": "43d423236915b8035add977da432b4b91ed06ec1d4f1f14a6a8870a4c33ce6c9",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T12:52:38.568207+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -470,10 +470,10 @@
         "2026.2.0",
         "2026.1.0"
       ],
-      "hash_conteudo": "9174c667c13dcdf639412f0e3bc2ad9a99aae2b9346ebaed104ae07f46eb84ba",
+      "hash_conteudo": "a3c0657734d47df9eaf30a7d1b77f09a46ac2546873456420ed2ac3bf4452465",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-12-01T19:42:46.718963+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -489,10 +489,10 @@
       "historico_versoes": [
         "v2024.3.2"
       ],
-      "hash_conteudo": "51b66a2506c3553efbd40ddf1f52323359598e985510de903a9933008b7af2ec",
+      "hash_conteudo": "6f2f536c6c7415216b4235b4f077e10401760a367c5c11a390c942239750f733",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T12:52:38.568207+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -507,10 +507,10 @@
       "historico_versoes": [
         "2026.1.0"
       ],
-      "hash_conteudo": "0d2d9c797ef3020d944804286e1a2067158a08ff6f22a863fc686f01deab796f",
+      "hash_conteudo": "f21447840dbce7cce739be1ea84f829774338d45228af08d0a13b817b968afa7",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T09:19:17.412006+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -525,10 +525,10 @@
       "historico_versoes": [
         "2026.2"
       ],
-      "hash_conteudo": "d31828a31c26b1c449855ff4f3418016ebbce225193c7e4528937eebe66fa97f",
+      "hash_conteudo": "43ebb1c10c3fb01325e5499397466fddd3d09c8e14caee0277612b0d9cac8319",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T12:52:38.568207+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     },
     {
@@ -543,10 +543,10 @@
       "historico_versoes": [
         "2026.2"
       ],
-      "hash_conteudo": "6b8926e10c1bb53f6cee589e217d9adcda05bd632a6058facf47b84fbf060bad",
+      "hash_conteudo": "f2bc2faaef6742763cda4b438f3bdb5ee16849a2742a2a8195b38ad3268de82e",
       "nova_versao": false,
       "data_ultima_atualizacao": "2026-11-20T12:52:38.568207+00:00",
-      "ultima_verificacao": "2026-12-10T07:31:43.692285+00:00",
+      "ultima_verificacao": "2026-12-10T13:23:49.636752+00:00",
       "ultimo_erro": null
     }
   ]
